@@ -1,0 +1,41 @@
+{
+  "name": "dj-kesh",
+  "description": "Dj Kesh WhatsApp bot",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/DJ-KESH",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "dj-kesh",
+    "nodejs"
+  ],
+  "env": {
+    "OWNER_NAME": {
+      "description": "Bot owner's display name",
+      "value": "Dj Kesh"
+    },
+    "OWNER_NUMBER": {
+      "description": "Owner WhatsApp number in international format, digits only",
+      "value": "2347068424809"
+    },
+    "PREFIX": {
+      "description": "Command prefix",
+      "value": "."
+    },
+    "BOT_NAME": {
+      "description": "WhatsApp bot name",
+      "value": "Dj Kesh"
+    },
+    "AUTO_REPLY": {
+      "description": "Enable basic automatic replies",
+      "value": "true"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 0
+    },
+    "worker": {
+      "quantity": 1
+    }
+  }
+}
